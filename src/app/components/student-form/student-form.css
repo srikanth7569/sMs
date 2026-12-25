@@ -1,0 +1,57 @@
+.form-card {
+  overflow: hidden;
+  position: relative;
+}
+
+.form-head {
+  padding: 24px 24px 20px;
+  background: linear-gradient(135deg, var(--forest), var(--forest-mid));
+  color: #f8fbf7;
+}
+.form-head::after {
+  content: '';
+  position: absolute;
+  top: -70px;
+  right: -70px;
+  width: 170px;
+  height: 170px;
+  border: 1px solid rgba(167, 243, 208, 0.18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.form-head .eyebrow { color: #9fe8c4; }
+.is-editing .form-head {
+  background: linear-gradient(135deg, #7c3a0f, #b45309);
+}
+.is-editing .form-head .eyebrow { color: #fde68a; }
+
+.form-head h2 {
+  font-family: var(--display);
+  font-size: 25px;
+  font-weight: 600;
+  margin: 5px 0 4px;
+}
+.form-head p { margin: 0; font-size: 13px; color: #cbe6d7; }
+.is-editing .form-head p { color: #fde8c8; }
+
+.cancel-btn {
+  position: relative;
+  z-index: 1;
+  margin-top: 14px;
+  padding: 6px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.cancel-btn:hover { background: rgba(255, 255, 255, 0.2); }
+
+form { padding: 24px; }
+.primary-btn svg { width: 17px; height: 17px; }
+
+@media (max-width: 1020px) {
+  .form-card { max-width: 560px; }
+}
