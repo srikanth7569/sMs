@@ -8,9 +8,6 @@
 app-student-form { position: sticky; top: 24px; }
 .main-panel { min-width: 0; }
 
-.hero-banner { margin: 0 0 22px; overflow: hidden; }
-.hero-banner img { display: block; width: 100%; height: auto; }
-
 .page-header {
   display: flex;
   justify-content: space-between;
